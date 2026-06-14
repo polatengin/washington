@@ -42,7 +42,7 @@
     "@docusaurus/types": "3.10.0",
     "chokidar": "5.0.0",
     "http-proxy-middleware": "3.0.5",
-    "tsx": "4.21.0",
+    "tsx": "4.22.4",
     "typescript": "6.0.2"
   },
   "browserslist": {
